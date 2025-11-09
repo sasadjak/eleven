@@ -1,0 +1,19 @@
+{
+  "turnservers": [
+  {
+    "protocol": "turn",
+    "host": "178.156.197.19",
+    "port": "3288",
+    "username": "sasadjak",
+    "password": "supertajna"
+  }
+],
+"rendezvous": {
+  "host": "178.156.197.19",
+  "port": "4332"
+},
+  "winversion" : "1.43.0",
+  "macversion" : "1.0.0",
+  "linuxversion" : "1.0.0",
+  "none" : "none"
+}
